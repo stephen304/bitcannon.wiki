@@ -22,5 +22,5 @@ You may verify that MongoDB is running by opening `C:\Program Files\MongoDB\bin\
 You may verify that MongoDB is running by opening `bin/mongo`. If everything is functioning, it won't report any errors and it will display a prompt.
 
 ## Linux Steps
-* Use your distro's package manager to install MongoDB
+* Use your distro's package manager to install MongoDB _(**Use at least v2.6**)_
 * Use your distro's service manager to start the MongoDB service
