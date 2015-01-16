@@ -1,8 +1,8 @@
 There are several torrent sites that offer archives of their partial or complete torrent database.
 * Kickass
 * Demonoid
-Navigate to these sites' API page to find download links.
 
+See the footer of these sites for a link to the API page, which contains the archives
 > Tip: I would advise against downloading full backups as files larger than 500mb can take half an hour or more to import even on fast computers
 
 ## Importing Torrent Archives
