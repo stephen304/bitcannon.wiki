@@ -13,4 +13,6 @@ See the footer of these sites for a link to the API page, which contains the arc
 * Drag the resulting txt file onto the BitCannon executable
 * Wait
 
-When the BitCannon window closes, navigate to the web interface to verify that new torrents have been added
+At any time, you may start the bitcannon executable normally to browse torrents as they import.
+
+When the BitCannon window closes, the torrents should be imported.
