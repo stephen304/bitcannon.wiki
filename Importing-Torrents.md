@@ -16,8 +16,8 @@ See the footer of these sites for a link to the API page, which contains the arc
 
 ## Manually Importing Torrent Archives
 * Download the archive you wish to import
-* __Unzip the file using 7zip or a similar utility!__ 
-* Drag the resulting txt file onto the BitCannon executable
+* You may unzip the txt file from the gz archive or import it as a gz file
+* Drag the file onto the BitCannon executable
 * Wait
 
 At any time, you may start the bitcannon executable normally to run the server, and use http://127.0.0.1:1337/ to browse torrents as they import.
