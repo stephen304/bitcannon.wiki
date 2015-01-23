@@ -5,6 +5,7 @@
 * Execute the mongod
 
 ## Windows Steps
+Note: MongoDB 2.6 doesn't support WindowsXP. BitCannon requires MongoDB 2.6. There is no way around this.
 * Download the Windows installer from [the MongoDB downloads page](https://www.mongodb.org/downloads)
 * Run the installer and use the default settings
 * Create the `C:\data\db` folder
