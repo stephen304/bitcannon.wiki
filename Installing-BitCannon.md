@@ -9,7 +9,6 @@ Linux Upstart example file
 Edit /etc/init/bitcannon.conf
 
 `
-
 setuid youruser
 setgid youruser
 
@@ -19,4 +18,5 @@ stop on runlevel [016]
 
 exec /home/home/bitcannon/bitcannon_linux_386
 `
+
 Note: Replace `bitcannon_linux_386` by your system binary...
