@@ -16,7 +16,7 @@ start on runlevel [2345]
 
 stop on runlevel [016]
 
-exec /home/home/bitcannon/bitcannon_linux_386
+exec /path_to_bitcannon/bitcannon_linux_386
 
 ```
 
