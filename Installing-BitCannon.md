@@ -17,6 +17,7 @@ start on runlevel [2345]
 stop on runlevel [016]
 
 exec /home/home/bitcannon/bitcannon_linux_386
+
 `
 
 Note: Replace `bitcannon_linux_386` by your system binary...
