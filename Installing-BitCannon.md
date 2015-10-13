@@ -6,7 +6,8 @@
 * Open http://127.0.0.1:1337/ in your web browser
 
 Linux Upstart example file
-Edit `/etc/init/bitcannon.conf`
+
+Edit: `/etc/init/bitcannon.conf`
 
 ```
 setuid youruser
