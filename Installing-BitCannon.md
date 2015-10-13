@@ -16,7 +16,7 @@ setgid youruser
 start on runlevel [2345]
 
 stop on runlevel [016]
-
+chdir /path_to_bitcannon
 exec /path_to_bitcannon/bitcannon_linux_386
 
 ```
