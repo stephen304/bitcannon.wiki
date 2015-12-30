@@ -14,11 +14,9 @@ Note: MongoDB 2.6 doesn't support WindowsXP. BitCannon requires MongoDB 2.6. The
 You may verify that MongoDB is running by opening `C:\Program Files\MongoDB\bin\mongo.exe`. If everything is functioning, it won't report any errors and it will display a prompt.
 
 ## Mac Steps
-(I don't have a mac, so if these are incorrect, PLEASE correct me)
-* Download the Mac archive from [the MongoDB downloads page](https://www.mongodb.org/downloads)
-* Extract the contents somewhere convenient
-* Create the `/data/db` folder on Macintosh HD
-* Double click on the `bin/mongod` file in the files extracted from MongoDB
+* Install [Homebrew](http://brew.sh)
+* Install MongoDB using homebrew;
+`brew install mongodb`
 
 You may verify that MongoDB is running by opening `bin/mongo`. If everything is functioning, it won't report any errors and it will display a prompt.
 
